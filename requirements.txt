@@ -1,0 +1,12 @@
+numpy
+pandas
+pyarrow
+requests
+remotezip
+av
+pillow
+torch
+torchvision
+transformers==5.27.0
+accelerate
+pytest
